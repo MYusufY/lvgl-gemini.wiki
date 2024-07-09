@@ -1,4 +1,4 @@
-********`__````**# **````__`********Welcome to the LVGL Gemini wiki!
+****Welcome to the LVGL Gemini wiki!****
 
 You can learn how to use LVGL Gemini, how to upload it, how to set it up and more!
 
